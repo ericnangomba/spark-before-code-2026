@@ -2,7 +2,7 @@
 
 An interactive 2026 archive by Eric Nang’omba for the [DEV New Year Challenge](https://dev.to/challenges/new-year-2026-12-30).
 
-Instead of browsing a portfolio, step into 8 illustrative everyday problems, inspect the evidence and choose a response. Each decision reveals the corresponding project, a dated code milestone, and a principle for 2027. Export a personal playbook after exploring the lab.
+Instead of browsing a portfolio, step into 8 illustrative everyday problems, inspect the evidence and choose a response. The animated hero wheel uses the real project marks as navigation: hover or focus to bring each problem closer, then select it to open its field situation. Motion can be paused and honours reduced-motion preferences. Each decision reveals the corresponding project milestone and a principle for 2027. Export a personal playbook after exploring the lab.
 
 Case situations are illustrative; selected code milestones are real. This is not a record of actual customers, admissions, tender outcomes, payments, savings or municipal rebates.
 
