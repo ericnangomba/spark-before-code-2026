@@ -2,7 +2,7 @@
 
 An interactive 2026 archive by Eric Nang’omba for the [DEV New Year Challenge](https://dev.to/challenges/new-year-2026-12-30).
 
-Instead of browsing a portfolio, step into 8 illustrative everyday problems, inspect the evidence and choose a response. The animated hero wheel uses the real project marks as navigation: hover or focus to bring each problem closer, then select it to open its field situation. Motion can be paused and honours reduced-motion preferences. Each decision reveals the corresponding project milestone and a principle for 2027. Export a personal playbook after exploring the lab.
+Instead of browsing a portfolio, step into 8 illustrative everyday problems, inspect the evidence and choose a response. The animated hero wheel uses the real project marks as navigation: hover or focus to enlarge the actual logo and project brief into a central panel roughly twice the question circle’s width, then select it to open its field situation. Motion can be paused and honours reduced-motion preferences. Each decision reveals the corresponding project milestone and a principle for 2027. Export a personal playbook after exploring the lab.
 
 Case situations are illustrative; selected code milestones are real. This is not a record of actual customers, admissions, tender outcomes, payments, savings or municipal rebates.
 
@@ -36,3 +36,5 @@ Individual decision reveals also compare that choice's vector to each still-unex
 The eight field exhibits use the existing projects’ marks and brand-derived palettes, with original case-specific SVG illustrations. The PayMerch Mobile logo was supplied by the project owner. The remaining marks are from the corresponding project assets: Pamchenga app icon, Fit Before Dispatch PWA doorway mark, TenderAgent wordmark, IAG Cape Town Grocery Deals app icon, eCardWallet logo, STVS crest and LeakRecover app icon. They identify the work and do not indicate an endorsement or a live transaction. Project marks remain the property of their respective owners.
 
 The 37 fixed input texts are encoded into 256-dimensional vectors (the index is embedded in `public/index.html`). On a fresh route, PayMerch decision B suggests “The hidden clause”; decision A instead suggests “The vanished receipt.” Both are semantic journeys, not grading decisions.
+
+The hero and branded exhibit share inline display assets to eliminate separate logo requests. Three larger PNGs are resized and encoded as WebP; the eight original source marks are preserved in public/assets. Their combined display bytes drop from 638,706 to 109,063 (not a measurement of network latency).
